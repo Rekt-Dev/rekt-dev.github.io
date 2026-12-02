@@ -1138,7 +1138,7 @@
 
                                 <pre><span class="t-dim">$ </span><span class="t-cmd">kubectl get prometheusrule -n monitoring</span>
 
-<span class="t-ok">homelab-custom-alerts   Active</span>
+<span class="t-ok">custom-alerts   Active</span>
 
 <span class="t-dim">NodeMemoryPressureHigh</span>
 
@@ -1154,7 +1154,7 @@
 
                                 <h4>K8s Observability Stack</h4>
 
-                                <p>kube-prometheus-stack tuned for a RAM-constrained homelab &mdash; custom PrometheusRule CRDs for node, etcd, and pod-lifecycle alerts. Alertmanager routing with push notifications.</p>
+                                <p>kube-prometheus-stack tuned for a RAM-constrained cluster &mdash; custom PrometheusRule CRDs for node, etcd, and pod-lifecycle alerts. Alertmanager routing with push notifications.</p>
 
                                 <a href="https://github.com/Rekt-Dev/k8s-observability-stack" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a>
 
@@ -1242,7 +1242,7 @@
                         </div>
                     </div>
 
-                    <!-- hyperv-ubuntu-k3s-dr-lab -->
+                    <!-- hyperv-ubuntu-k3s-dr -->
 
                     <div class="col-lg-4 col-md-6">
 
@@ -1254,7 +1254,7 @@
 
                                 <pre><span class="t-dim">$ </span><span class="t-cmd">kubectl get nodes</span>
 
-<span class="t-ok">k3s-lab   Ready   control-plane,master</span>
+<span class="t-ok">k3s-node   Ready   control-plane,master</span>
 
 <span class="t-dim">dr-vm    restore target (kit verified)</span>
 
@@ -1270,7 +1270,7 @@
 
                                 <p>Hyper-V VMs provisioned unattended with Ubuntu 22.04 autoinstall (NoCloud seed ISO built through IMAPI2FS, installer prompt confirmed over the Hyper-V WMI keyboard). A single-node k3s cluster plus a blank restore target into which an encrypted production backup kit, including the Postgres dump, is restored to prove recoverability. Key-only SSH through the host as a jump, NAT networking, PowerShell tooling and a runbook.</p>
 
-                                <a href="https://github.com/Rekt-Dev/hyperv-ubuntu-k3s-dr-lab" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a>
+                                <a href="https://github.com/Rekt-Dev/hyperv-ubuntu-k3s-dr" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a>
 
                             </div>
 
@@ -1280,7 +1280,7 @@
 
 
 
-                    <!-- gitops-argocd-homelab -->
+                    <!-- gitops-argocd -->
 
                     <div class="col-lg-4 col-md-6">
 
@@ -1306,11 +1306,11 @@
 
                                 <div><span class="project-tag">ArgoCD</span><span class="project-tag">GitOps</span><span class="project-tag">App of Apps</span></div>
 
-                                <h4>GitOps &mdash; ArgoCD Homelab</h4>
+                                <h4>GitOps &mdash; ArgoCD</h4>
 
                                 <p>Full GitOps setup using App of Apps. AppProject with source/destination restrictions, per-application selfHeal policies, ArgoCD RBAC mapped to identity provider groups.</p>
 
-                                <a href="https://github.com/Rekt-Dev/gitops-argocd-homelab" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a>
+                                <a href="https://github.com/Rekt-Dev/gitops-argocd" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a>
 
                             </div>
 
