@@ -974,7 +974,7 @@
 
                         <span class="badge-pill">Team Leadership</span>
 
-                        <span class="badge-pill">Platform Engineering</span>
+                        <span class="badge-pill">Infrastructure Engineering</span>
 
                         <span class="badge-pill">Kubernetes Security</span>
 
@@ -1026,7 +1026,7 @@
 
 
 
-        <!-- PLATFORM ENGINEERING -->
+        <!-- INFRASTRUCTURE & SYSTEMS -->
 
         <section class="projects-section" id="projects" style="background:#08080f; padding-bottom:2rem;">
 
@@ -1036,7 +1036,7 @@
 
                     <p class="section-label">Infrastructure &amp; Security</p>
 
-                    <h2>Platform Engineering</h2>
+                    <h2>Infrastructure &amp; Systems</h2>
 
                     <p style="color:rgba(255,255,255,0.38);font-size:0.88rem;margin-top:-1.5rem;margin-bottom:3rem;font-family:'JetBrains Mono',monospace;">3-node kubeadm cluster &nbsp;&middot;&nbsp; Calico CNI &nbsp;&middot;&nbsp; containerd &nbsp;&middot;&nbsp; k8s v1.35</p>
 
@@ -1202,6 +1202,67 @@
                     </div>
 
 
+
+                    <!-- hybrid-windows-linux-infra -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="infra-card" style="--card-accent:#38bdf8;">
+                            <a href="./assets/img/project-hybrid-infra.png" target="_blank" rel="noopener"><img class="project-card-img" src="./assets/img/project-hybrid-infra.png" alt="Enterprise root CA" loading="lazy" style="width:100%;height:190px;object-fit:cover;"></a>
+                            <div class="infra-body">
+                                <div><span class="project-tag">Active Directory</span><span class="project-tag">AD CS</span><span class="project-tag">Ansible</span><span class="project-tag">Intune</span></div>
+                                <h4>Hybrid Windows + Linux Enterprise Infrastructure</h4>
+                                <p>Mixed-fleet estate: dual-DC Active Directory with replication, GPO and delegation; DC-owned DNS/DHCP; enterprise PKI on AD CS issuing certificates to the Linux fleet; Ubuntu servers provisioned and hardened with Ansible (agentless, idempotent); Intune for MDM/UEM compliance.</p>
+                                <div class="mt-3"><a href="https://github.com/Rekt-Dev/hybrid-windows-linux-infra" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- nginx-reverse-proxy-tls -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="infra-card" style="--card-accent:#f472b6;">
+                            <div class="infra-body">
+                                <div><span class="project-tag">nginx</span><span class="project-tag">TLS</span><span class="project-tag">Load Balancing</span><span class="project-tag">Ansible</span></div>
+                                <h4>nginx Reverse Proxy + TLS</h4>
+                                <p>nginx as a TLS-terminating reverse proxy and load balancer on Ubuntu, with firewall integration and Ansible role; certificates issued from an internal AD CS enterprise CA.</p>
+                                <div class="mt-3"><a href="https://github.com/Rekt-Dev/nginx-reverse-proxy-tls" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- terraform-aws-eks-secure -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="infra-card" style="--card-accent:#fb923c;">
+                            <div class="infra-body">
+                                <div><span class="project-tag">Terraform</span><span class="project-tag">AWS EKS</span><span class="project-tag">KMS</span><span class="project-tag">IRSA</span></div>
+                                <h4>Terraform AWS EKS &mdash; Secure Baseline</h4>
+                                <p>Modular IaC for a hardened EKS baseline: private API endpoint, KMS envelope encryption, IMDSv2, IRSA for pod-level IAM, remote state on S3/DynamoDB.</p>
+                                <div class="mt-3"><a href="https://github.com/Rekt-Dev/terraform-aws-eks-secure" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- gitops-argocd -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="infra-card" style="--card-accent:#a3e635;">
+                            <div class="infra-body">
+                                <div><span class="project-tag">ArgoCD</span><span class="project-tag">GitOps</span><span class="project-tag">Kubernetes</span><span class="project-tag">RBAC</span></div>
+                                <h4>GitOps with ArgoCD</h4>
+                                <p>App-of-Apps delivery with AppProject restrictions, per-application sync policies, and RBAC mapped to identity-provider groups.</p>
+                                <div class="mt-3"><a href="https://github.com/Rekt-Dev/gitops-argocd" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- app-infra-templates -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="infra-card" style="--card-accent:#22d3ee;">
+                            <div class="infra-body">
+                                <div><span class="project-tag">Apache</span><span class="project-tag">Tomcat</span><span class="project-tag">IIS</span><span class="project-tag">WebSphere</span><span class="project-tag">Jenkins</span></div>
+                                <h4>Application Server Configuration Templates</h4>
+                                <p>Annotated configuration for Apache (reverse proxy, load balancer, HTTPS), Tomcat (systemd unit, JVM options, JDBC data source), IIS, WebSphere traditional (wsadmin deployment) and a Jenkins rolling WAR deployment pipeline, plus Linux operations commands.</p>
+                                <div class="mt-3"><a href="https://github.com/Rekt-Dev/app-infra-templates" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">GitHub</a></div>
+                            </div>
+                        </div>
+                    </div>
 
                     <!-- web-platform-infra -->
                     <div class="col-lg-4 col-md-6">
